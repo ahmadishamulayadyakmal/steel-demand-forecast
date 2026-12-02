@@ -1,0 +1,13 @@
+country,year,demand_mt,source,vintage_note
+China,2018,836.1,worldsteel Short Range Outlook April 2021 (via Nippon Steel factbook),
+China,2019,911.9,worldsteel Short Range Outlook April 2022 (via Nippon Steel factbook),
+China,2020,1006.3,worldsteel Short Range Outlook April 2022 (via Nippon Steel factbook),
+China,2021,954.4,World Steel in Figures 2026,
+China,2022,926.7,World Steel in Figures 2026,
+China,2023,905.1,World Steel in Figures 2026,
+China,2024,856.6,World Steel in Figures 2026,
+China,2025,796.0,World Steel in Figures 2026,
+Indonesia,2021,15.46,Indonesian Iron and Steel Association (IISIA) via SEAISI reporting,Apparent steel consumption
+Indonesia,2022,16.6,Derived from IISIA/SEAISI reported +7.3% growth in 2022,2022 = 15.46 * 1.073 = 16.59 rounded to 16.6; growth rate reported by SEAISI webinar
+Indonesia,2023,17.4,SEAISI webinar (worldsteel SRO-based forecast table),Reported as 17.4 Mt (+5.0% on 2022)
+Indonesia,2024,18.3,SEAISI / IISIA,Reported as 18.3 Mt (+5.3% on 2023); IISIA forecast made in 2024 was also 18.3 Mt

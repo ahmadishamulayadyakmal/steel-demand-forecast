@@ -1,0 +1,5 @@
+country,driver,correlation_with_demand_growth,n_years,note
+China,gdp_growth_pct,-0.407,6,
+China,real_estate_investment_growth_pct,,4,too few years to interpret
+China,vehicle_production_growth,-0.743,6,
+Indonesia,gdp_growth_pct,,3,too few years to interpret

@@ -1,0 +1,6 @@
+year,apparent_steel_consumption_mt,source,note
+2021,15.46,Indonesian Iron and Steel Association (IISIA) via SEAISI reporting,Apparent steel consumption
+2022,16.6,Derived from IISIA/SEAISI reported +7.3% growth in 2022,2022 = 15.46 * 1.073 = 16.59 rounded to 16.6; growth rate reported by SEAISI webinar
+2023,17.4,SEAISI webinar (worldsteel SRO-based forecast table),Reported as 17.4 Mt (+5.0% on 2022)
+2024,18.3,SEAISI / IISIA,Reported as 18.3 Mt (+5.3% on 2023); IISIA forecast made in 2024 was also 18.3 Mt
+2025,19.6,SEAISI webinar (Kallanish report of SEAISI demand forecast event Aug 2024),FORECAST not realised: +5.5% on 2024

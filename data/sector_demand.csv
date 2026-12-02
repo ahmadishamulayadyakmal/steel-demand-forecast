@@ -1,0 +1,49 @@
+country,year,sector,share_pct,demand_mt
+China,2018,Construction & infrastructure,52.0,434.77
+China,2018,Manufacturing,31.0,259.19
+China,2018,Automotive,12.0,100.33
+China,2018,Other transport,5.0,41.8
+China,2019,Construction & infrastructure,52.0,474.19
+China,2019,Manufacturing,31.0,282.69
+China,2019,Automotive,12.0,109.43
+China,2019,Other transport,5.0,45.59
+China,2020,Construction & infrastructure,52.0,523.28
+China,2020,Manufacturing,31.0,311.95
+China,2020,Automotive,12.0,120.76
+China,2020,Other transport,5.0,50.31
+China,2021,Construction & infrastructure,52.0,496.29
+China,2021,Manufacturing,31.0,295.86
+China,2021,Automotive,12.0,114.53
+China,2021,Other transport,5.0,47.72
+China,2022,Construction & infrastructure,52.0,481.88
+China,2022,Manufacturing,31.0,287.28
+China,2022,Automotive,12.0,111.2
+China,2022,Other transport,5.0,46.34
+China,2023,Construction & infrastructure,52.0,470.65
+China,2023,Manufacturing,31.0,280.58
+China,2023,Automotive,12.0,108.61
+China,2023,Other transport,5.0,45.26
+China,2024,Construction & infrastructure,52.0,445.43
+China,2024,Manufacturing,31.0,265.55
+China,2024,Automotive,12.0,102.79
+China,2024,Other transport,5.0,42.83
+China,2025,Construction & infrastructure,52.0,413.92
+China,2025,Manufacturing,31.0,246.76
+China,2025,Automotive,12.0,95.52
+China,2025,Other transport,5.0,39.8
+Indonesia,2021,Construction & infrastructure,78.0,12.06
+Indonesia,2021,Manufacturing,14.2,2.2
+Indonesia,2021,Automotive,5.5,0.85
+Indonesia,2021,Other transport,2.3,0.36
+Indonesia,2022,Construction & infrastructure,78.0,12.95
+Indonesia,2022,Manufacturing,14.2,2.36
+Indonesia,2022,Automotive,5.5,0.91
+Indonesia,2022,Other transport,2.3,0.38
+Indonesia,2023,Construction & infrastructure,78.0,13.57
+Indonesia,2023,Manufacturing,14.2,2.47
+Indonesia,2023,Automotive,5.5,0.96
+Indonesia,2023,Other transport,2.3,0.4
+Indonesia,2024,Construction & infrastructure,78.0,14.27
+Indonesia,2024,Manufacturing,14.2,2.6
+Indonesia,2024,Automotive,5.5,1.01
+Indonesia,2024,Other transport,2.3,0.42

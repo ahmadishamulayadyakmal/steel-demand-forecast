@@ -1,0 +1,15 @@
+country,year,gdp_growth_pct,real_estate_investment_growth_pct,vehicle_production_million_units,source
+China,2018,6.8,,27.81,World Bank GDP growth; OICA motor vehicle production via CEIC/Wikipedia
+China,2019,6.0,,25.72,World Bank GDP growth; OICA motor vehicle production
+China,2020,2.2,,25.23,World Bank GDP growth; OICA motor vehicle production
+China,2021,8.6,4.4,26.08,World Bank GDP growth; NBS real estate investment; OICA motor vehicle production
+China,2022,3.0,-10.0,27.02,World Bank GDP growth; NBS real estate investment; OICA motor vehicle production
+China,2023,5.2,-9.6,30.16,World Bank GDP growth; NBS real estate investment; OICA motor vehicle production
+China,2024,5.0,-10.6,31.28,World Bank GDP growth; NBS real estate investment (CNY 10.028 trillion); OICA/CAAM motor vehicle production
+Indonesia,2018,5.17,,,"BPS Statistics Indonesia GDP growth; vehicle production not in this file before 2020"
+Indonesia,2019,5.02,,,"BPS Statistics Indonesia GDP growth"
+Indonesia,2020,-2.07,,0.690,"BPS Statistics Indonesia GDP growth; Gaikindo vehicle production"
+Indonesia,2021,3.70,,1.122,"BPS Statistics Indonesia GDP growth; Gaikindo vehicle production"
+Indonesia,2022,5.31,,1.470,"BPS Statistics Indonesia GDP growth; Gaikindo vehicle production"
+Indonesia,2023,5.05,,1.396,"BPS Statistics Indonesia GDP growth; Gaikindo vehicle production"
+Indonesia,2024,5.03,,1.197,"BPS Statistics Indonesia GDP growth; Gaikindo vehicle production (wholesales 0.866 million units)"

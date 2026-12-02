@@ -1,0 +1,9 @@
+year,commodity,total_imports_mt,supplier,supplier_share_pct,source,note
+2024,iron ore,1237.8,Australia,62.0,General Administration of Customs of China (total); Banchero Costa vessel-tracking data Jan-Nov 2024 (share),Total is GACC full-year 2024; share is vessel-tracking volume share
+2024,iron ore,1237.8,Brazil,22.0,General Administration of Customs of China (total); Banchero Costa vessel-tracking data Jan-Nov 2024 (share),Share is vessel-tracking volume share
+2024,iron ore,1237.8,South Africa,3.0,CEPII BACI reconciled customs data (value share),Value share; volume share similar order
+2024,iron ore,1237.8,India,2.4,CEPII BACI reconciled customs data (value share),Value share
+2024,coking coal,115.0,Mongolia,46.0,EURACOAL Market Report 2025 no.1 (total); SSY Global (Mongolia 56.8 Mt),Total coking coal imports 115 Mt in 2024; Mongolia share about half (52.0 Mt Mongolian exports per EURACOAL; 56.8 Mt per SSY)
+2024,coking coal,115.0,Russia,26.0,EURACOAL Market Report 2025 no.1; Hellenic Shipping News (Russia 30.5 Mt),Russia about a quarter of coking coal imports
+2024,coking coal,115.0,Australia,9.0,Hellenic Shipping News (Australia 10.4 Mt in 2024),Australia re-entered the market in early 2023
+2024,coking coal,115.0,United States,9.0,Hellenic Shipping News (US 10.7 Mt in 2024),US about 9% of coking coal imports

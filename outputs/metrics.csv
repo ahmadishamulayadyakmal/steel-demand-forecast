@@ -1,0 +1,5 @@
+country,model,test_period,rmse_mt,mape_pct
+China,Holt damped trend,2023-2025,119.86859157662407,12.845788988969945
+China,Naive (last value),2023-2025,86.53142011238849,8.996530283103265
+China,Linear trend (log),2023-2025,183.05237609009222,20.506902701635255
+Indonesia,Scenario growth (base 5.0%/yr),2025 forecast vs SEAISI 19.6 Mt,0.39,1.99

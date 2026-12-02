@@ -1,0 +1,8 @@
+route_id,commodity,origin,origin_country,destination,sea_distance_nm,typical_transit_days_at_13kn,chokepoints,note
+R1,iron ore,Port Hedland,Australia,Qingdao (China),3300,10.6,Lombok Strait / South China Sea,Approximate route distance; main Australian iron ore port to China
+R2,iron ore,Tubarao,Brazil,Qingdao (China),10800,34.6,Cape of Good Hope / Strait of Malacca,Approximate route distance via Cape of Good Hope
+R3,iron ore,Saldanha Bay,South Africa,Qingdao (China),6900,22.1,Cape of Good Hope / Strait of Malacca,Approximate route distance
+R4,iron ore,Dampier,Australia,Qingdao (China),3400,10.9,Lombok Strait / South China Sea,Approximate route distance
+R5,coking coal,Hay Point,Australia,Qingdao (China),4000,12.8,Strait of Malacca / South China Sea,Approximate route distance; seaborne coking coal
+R6,coking coal,Vanino (Russian Far East),Russia,Qingdao (China),1400,4.5,Sea of Japan,Approximate route distance; short-haul seaborne coking coal
+R7,coking coal,Gants Mod / Zamyn-Uud,Mongolia,Baotou / northern China steel mills,0,,Overland (truck and rail),Overland route not seaborne; distance not in nautical miles

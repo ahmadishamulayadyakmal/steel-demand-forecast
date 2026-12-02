@@ -1,0 +1,9 @@
+country,sector,share_pct,source
+China,Construction & infrastructure,52.0,"worldsteel global end-use split 2025, applied as a scenario"
+China,Manufacturing,31.0,"worldsteel global end-use split 2025, applied as a scenario"
+China,Automotive,12.0,"worldsteel global end-use split 2025, applied as a scenario"
+China,Other transport,5.0,"worldsteel global end-use split 2025, applied as a scenario"
+Indonesia,Construction & infrastructure,78.0,IISIA construction share 78%; residual allocated by worldsteel global non-construction proportions
+Indonesia,Manufacturing,14.2,IISIA construction share 78%; residual allocated by worldsteel global non-construction proportions
+Indonesia,Automotive,5.5,IISIA construction share 78%; residual allocated by worldsteel global non-construction proportions
+Indonesia,Other transport,2.3,IISIA construction share 78%; residual allocated by worldsteel global non-construction proportions
