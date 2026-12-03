@@ -58,7 +58,7 @@ CELLS = [
      "          f'RMSE {np.sqrt(np.mean((test.values - pred) ** 2)):.1f} Mt')"),
     ("md", "## 4. Forecast fan to 2030\n\n"
      "China: Holt trend, linear trend, flat naive, and the worldsteel Short "
-     "Range Outlook anchor (-1.5% in 2026, flat in 2027). Indonesia: "
+     "Range Outlook anchor (October 2026: -2.0% in 2026, -1.0% in 2027). Indonesia: "
      "growth scenarios from the 2024 base of 18.3 Mt."),
     ("code", "fc = pd.read_csv(ROOT / 'outputs' / 'total_forecasts.csv')\n"
      "print(fc.pivot_table(index='year', columns=['country', 'scenario'], "
@@ -81,8 +81,9 @@ CELLS = [
      "'vehicle_production_million_units']])"),
     ("md", "## 6. Logistics: the raw-material lifeline\n\n"
      "China imported 1,237.8 Mt of iron ore in 2024 — about 70% of world "
-     "imports — 62% from Australia and 22% from Brazil by volume. Coking "
-     "coal imports were 115 Mt, about half overland from Mongolia."),
+     "imports — 62% from Australia and 22% from Brazil by volume, and "
+     "1,258.7 Mt in 2025, a record high. Coking "
+     "coal imports were 115 Mt in 2024, about half overland from Mongolia."),
     ("code", "routes = pd.read_csv(ROOT / 'data' / 'logistics_routes.csv')\n"
      "print(routes[['commodity', 'origin', 'destination', 'sea_distance_nm', "
      "'typical_transit_days_at_13kn', 'chokepoints']].to_string(index=False))\n"

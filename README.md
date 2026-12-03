@@ -24,13 +24,18 @@ coking coal logistics that feed it.
   presented as a fan, not a single line.
 - **2030 fan: 650.6 Mt (Holt trend) to 810.2 Mt (linear trend)**, with the
   flat naive at 796.0 Mt. The worldsteel Short Range Outlook anchor sits
-  near the top of the fan: -1.5% in 2026 (784.1 Mt) and flat in 2027
-  (796.0 Mt).
+  near the top of the fan: -2.0% in 2026 (780.1 Mt) and -1.0% in 2027
+  (772.3 Mt) — revised down in the October 2026 SRO from -1.5% and flat
+  in the April 2026 edition.
 - The driver is construction, not the wider economy: demand growth
-  correlates **-0.41 with GDP growth** and **-0.74 with vehicle-production
-  growth** (2019-2025, n=6). Real estate investment fell **-10.6% in
-  2024**, the third straight year of roughly -10% (NBS). Cars kept being
-  built — 31.28 million in 2024, a record — while steel demand fell.
+  correlates **-0.37 with GDP growth** and **-0.79 with vehicle-production
+  growth** (2019-2025, n=7). Real estate investment fell **-17.2% in
+  2025** (CNY 8.28 trillion, NBS), the fourth straight year of decline
+  and the steepest yet, after -10.6% in 2024. Cars kept being built —
+  34.53 million in 2025, a record — while steel demand fell. The
+  property-investment correlation itself is weak (**+0.18**, 2021-2025,
+  n=5): the construction story is in the levels, not in a tight
+  year-to-year correlation.
 
 ### 2. Indonesia: small base, steady growth, construction-led
 
@@ -49,7 +54,8 @@ coking coal logistics that feed it.
 
 - China imported **1,237.8 Mt of iron ore in 2024** (General
   Administration of Customs), about 70% of world imports: **62% from
-  Australia and 22% from Brazil** by volume.
+  Australia and 22% from Brazil** by volume — and **1,258.7 Mt in 2025**,
+  a record high (+1.8% year on year), even as crude steel output fell.
 - Coking coal imports were **115 Mt in 2024**, about half overland from
   Mongolia (~46%), a quarter from Russia (~26%).
 - Route length is the risk: Port Hedland to Qingdao is ~3,300 nautical
@@ -123,8 +129,10 @@ executed with `jupyter nbconvert --execute`.
   model, not a fitted time series. The wide 2030 fan for China
   (650.6-810.2 Mt) is the honest consequence.
 - **Correlations are not causation, and n is small.** Driver correlations
-  use 6 overlapping years for China; Indonesia's are not reported
-  (3 years). The property-investment correlation is not reported either
-  (4 overlapping years).
+  use 7 overlapping years for China (GDP, vehicle production) and 5 for
+  real estate investment; Indonesia's are not reported (3 years). The
+  property-investment correlation (+0.18) is weak — the construction
+  story is in the sustained multi-year decline, not in a tight
+  year-to-year correlation.
 - **Logistics distances are approximate** route distances, not surveyed
   voyages; transit days assume a Capesize at 13 knots.

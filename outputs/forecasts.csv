@@ -59,14 +59,14 @@ China,2030,naive_flat,Construction & infrastructure,52.0,413.92
 China,2030,naive_flat,Manufacturing,31.0,246.76
 China,2030,naive_flat,Automotive,12.0,95.52
 China,2030,naive_flat,Other transport,5.0,39.8
-China,2026,sro_anchor,Construction & infrastructure,52.0,407.73
-China,2026,sro_anchor,Manufacturing,31.0,243.07
-China,2026,sro_anchor,Automotive,12.0,94.09
-China,2026,sro_anchor,Other transport,5.0,39.2
-China,2027,sro_anchor,Construction & infrastructure,52.0,413.92
-China,2027,sro_anchor,Manufacturing,31.0,246.76
-China,2027,sro_anchor,Automotive,12.0,95.52
-China,2027,sro_anchor,Other transport,5.0,39.8
+China,2026,sro_anchor,Construction & infrastructure,52.0,405.65
+China,2026,sro_anchor,Manufacturing,31.0,241.83
+China,2026,sro_anchor,Automotive,12.0,93.61
+China,2026,sro_anchor,Other transport,5.0,39.01
+China,2027,sro_anchor,Construction & infrastructure,52.0,401.6
+China,2027,sro_anchor,Manufacturing,31.0,239.41
+China,2027,sro_anchor,Automotive,12.0,92.68
+China,2027,sro_anchor,Other transport,5.0,38.62
 Indonesia,2026,low,Construction & infrastructure,78.0,15.29
 Indonesia,2026,low,Manufacturing,14.2,2.78
 Indonesia,2026,low,Automotive,5.5,1.08

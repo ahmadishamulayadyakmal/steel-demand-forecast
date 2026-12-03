@@ -3,8 +3,8 @@
 China: Holt damped-trend exponential smoothing (statsmodels), fitted on
 apparent steel use 2018-2025. Backtest: fit on 2018-2022, forecast
 2023-2025, compared with a naive (last-value) benchmark. The worldsteel
-Short Range Outlook (April 2026) anchor - China demand -1.5% in 2026,
-flat in 2027 - is shown alongside as an external check, not as an input.
+Short Range Outlook (October 2026) anchor - China demand -2.0% in 2026,
+-1.0% in 2027 - is shown alongside as an external check, not as an input.
 
 Indonesia: only four realised annual points (2021-2024), too few for a
 time-series model, so the forecast is a transparent scenario model:
@@ -81,10 +81,13 @@ def main():
                                       index=FORECAST_YEARS)
     cn_fc["naive_flat"] = pd.Series(np.full(len(FORECAST_YEARS), y.iloc[-1]),
                                     index=FORECAST_YEARS)
-    # worldsteel SRO April 2026 anchor: China -1.5% in 2026, flat in 2027.
-    # External published forecast, shown alongside - not a model output.
+    # worldsteel SRO October 2026 anchor: China -2.0% in 2026, -1.0% in
+    # 2027 (revised down from the April 2026 SRO: -1.5% in 2026, flat in
+    # 2027). External published forecast, shown alongside - not a model
+    # output. 2026 = 796.0 * 0.98; 2027 = 780.1 * 0.99.
     cn_fc["sro_anchor"] = pd.Series(
-        [round(float(y.loc[2025]) * 0.985, 1), float(y.loc[2025])],
+        [round(float(y.loc[2025]) * 0.98, 1),
+         round(float(y.loc[2025]) * 0.98 * 0.99, 1)],
         index=[2026, 2027])
 
     # ---------------- Indonesia: scenario growth ----------------

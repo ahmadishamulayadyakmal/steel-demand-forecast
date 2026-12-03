@@ -62,7 +62,8 @@ def main():
     readme = (ROOT / "README.md").read_text()
     for token in ["954.4", "796.0", "16.6%", "650.6", "810.2", "9.0%",
                   "12.85%", "20.5%", "15.46", "18.3", "5.8%", "24.52",
-                  "1,237.8", "78%"]:
+                  "1,237.8", "78%", "780.1", "772.3", "34.53",
+                  "1,258.7", "-0.37", "-0.79", "0.18"]:
         check(token in readme, f"README missing token {token}")
 
     # No 'portfolio' wording anywhere in the repo (excluding .venv and
