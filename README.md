@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/steel-market-china-indonesia/tree/main/demand
+
 # Steel Demand Forecast — Indonesia & China by Sector
 
 Can steel demand in the world's largest market and in Southeast Asia's
